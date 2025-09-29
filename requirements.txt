@@ -1,6 +1,6 @@
 streamlit
 opencv-python-headless
-scikitlearn
+scikit-learn
 joblib
 pillow
 pandas
